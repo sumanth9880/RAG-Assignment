@@ -455,3 +455,6 @@ MIT License - See LICENSE file for details
 ---
 
 **Built with ❤️ for learning RAG systems**
+
+
+**Every thing is under review**
